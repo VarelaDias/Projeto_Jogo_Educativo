@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="PT-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo</title>
+    <style>
+        body {  
+            background-color: #282c34;
+            color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+        h1 {
+            color: #ffffff;
+            font-size: 3em;
+        }
+        h2 {
+            color: #ffffff;
+            font-size: 1.5em;
+        }
+        input{
+            padding: 8px 10px;
+            font-size: 16px;
+            border: 2px solid #ffffff;
+            background: transparent;
+            border-radius: 5px;
+            color: #ffffff;
+        }
+        input:focus {
+            color: rgb(229, 235, 235);
+            background-color: #212121;
+            outline-color: #cbd2d4;
+            border-color: #c2cfd3;
+            box-shadow: 000 0 10px #cad0d1;
+        }
+    </style>
+</head>
+<body>
+    <h1>Traduza!</h1>
+    <h1 id="pergunta" style="margin: 200px;"></h1>
+    <h2 id="resultado"></h2>
+    
+</body>
+<footer style="text-align: center; margin-top: 300px;">
+    <input type="text" id="resposta" placeholder="Digite a tradução">
+    <br>
+    <div id="resultado"></div>
+    <br>
+    <div id="placar"></div>
+    <div id="tempo"></div>
+    <script src="game.js"></script>
+</footer>
+</html>
